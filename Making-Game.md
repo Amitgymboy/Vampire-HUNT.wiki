@@ -7,7 +7,8 @@ It also has where the basic layout of the design is going to be as well
 ## Creating objects
 After i created a class for my object on my form i added the constructor code so it would place the object on the far right side of the form and get the right image for the object to be. The constructor code also creates the size of the object like 20 by 20       
 
-```public Planet(int spacing)
+```
+public Planet(int spacing)
         {
             x = 450;
             y = 20;
