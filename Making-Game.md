@@ -3,7 +3,15 @@ I have made the wire frame for my game which has what it will have on my game an
 It also has where the basic layout of the design is going to be as well
 ![](file:///C:/Users/amitkumar/Desktop/Capture.PNG)
 
-
+## Declaring fields
+After creating the class for the object i added the code to declare fields that were going to be use in the class in the code
+```
+        // declare fields to use in the class
+        public int x, y, width, height;//variables for the rectangle
+        public Image planetImage;//variable for the planet's image
+        public Rectangle planetRec;//variable for a rectangle to place our image in
+        public int score;
+``` 
 ## Creating objects
 After i created a class for my object on my form i added the constructor code so it would place the object on the far right side of the form and get the right image for the object to be. The constructor code also creates the size of the object like 20 by 20       
 
@@ -18,3 +26,5 @@ public Planet(int spacing)
             planetRec = new Rectangle(x, y, width, height);
         }
 ```
+
+After this i added to draw up the image of the object onto my form so that it actually shows up
