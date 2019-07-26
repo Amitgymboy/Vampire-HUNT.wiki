@@ -1,5 +1,0 @@
-# Coding
-
-##Constructor code 
-  
- 
