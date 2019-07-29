@@ -26,5 +26,23 @@ public Planet(int spacing)
             planetRec = new Rectangle(x, y, width, height);
         }
 ```
-
+## Drawing object on form
 After this i added to draw up the image of the object onto my form so that it actually shows up
+So i added this code in the form code
+```
+  private void pnlGame_Paint(object sender, PaintEventArgs e)
+        {
+   	//get the graphics used to paint on the panel control
+            g = e.Graphics;
+            //call the Planet class's DrawPlanet method to draw the image planet1 
+            planet1.drawPlanet(g);
+        }
+```
+And in the object class in put in
+```
+        public void drawPlanet(Graphics g)
+        {
+            planetRec = new Rectangle(x, y, width, height);
+            g.DrawImage(planetImage, planetRec);
+        }
+```
