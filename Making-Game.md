@@ -46,3 +46,30 @@ And in the object class in put in
             g.DrawImage(planetImage, planetRec);
         }
 ```
+## Making the objects move
+To make the objects move and rest at the right side when reaching the right side fully
+```
+ private void tmrplanet_Tick(object sender, EventArgs e)
+        {
+            for (int i = 0; i < 7; i++)
+            {
+                planet[i].movePlanet();
+            }
+            panel1.Invalidate();//makes the paint event fire to redraw the panel
+        }
+```
+and this code
+```
+ public void movePlanet()
+        {
+            x -= 5;
+
+            planetRec.Location = new Point(x, y);
+
+            if (planetRec.Location.X < 30)
+            {
+                x = 550;
+                planetRec.Location = new Point(x, y);
+            }
+
+        }``
