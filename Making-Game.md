@@ -72,7 +72,8 @@ and this code
                 planetRec.Location = new Point(x, y);
             }
 
-        }``
+        }
+```
 To make the objects move at different speeds i needed to add in code to do that and this code here declares
 ```
  Random xspeed = new Random();
