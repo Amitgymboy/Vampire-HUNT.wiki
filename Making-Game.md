@@ -73,3 +73,13 @@ and this code
             }
 
         }``
+To make the objects move at different speeds i needed to add in code to do that and this code here declares
+```
+ Random xspeed = new Random();
+```
+and this is the code that picks a random speed that the objects move from 5-20 in panel1 paint code
+```
+                 // generate a random number from 5 to 20 and put it in rndmspeed
+                int rndmspeed = xspeed.Next(5, 20);
+                planet[i].x -= rndmspeed;
+```
