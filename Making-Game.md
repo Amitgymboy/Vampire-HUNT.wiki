@@ -1,3 +1,25 @@
+## Pseudo-code
+Display the initial screen.
+Declare the variables to be used.
+Display instructions
+get a valid player name
+get a valid number of lives
+When the user clicks ‘Start’, enable timers to start the game.
+Repeat
+Move stakes and sword cross the screen.
+Move the player’s character left or right and up or down in response to the arrow keys.
+If a stake and swords reaches the left side of the screen then
+Place stake and sword at the right side of the screen
+	Increase score by 1.
+	Display the score.
+
+If a sword or stake hits the player’s character then
+	Decrease lives by 1
+	Display the score.
+
+Until user clicks the ‘Quit’ button or game is over.
+
+
 ## Wire-frame
 I have made the wire frame for my game which has what it will have on my game and where the objects and where the player is.
 It also has where the basic layout of the design is going to be as well
@@ -78,9 +100,15 @@ To make the objects move at different speeds i needed to add in code to do that 
 ```
  Random xspeed = new Random();
 ```
-and this is the code that picks a random speed that the objects move from 5-20 in panel1 paint code
+and this is the code that picks a random speed that the objects move from 5-15 in panel1 paint code
 ```
-                 // generate a random number from 5 to 20 and put it in rndmspeed
+                 // generate a random number from 5 to 15 and put it in rndmspeed
                 int rndmspeed = xspeed.Next(5, 20);
                 planet[i].x -= rndmspeed;
 ```
+For my sword object i made it move at a faster random speeds so the code was 
+```
+ // generate a random number from 5 to 20 and put it in rndmspeed
+                int rndmspeed = yspeed.Next(15, 30);
+                sword[i].x -= rndmspeed;
+``` 
