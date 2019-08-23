@@ -112,3 +112,28 @@ For my sword object i made it move at a faster random speeds so the code was
                 int rndmspeed = yspeed.Next(15, 30);
                 sword[i].x -= rndmspeed;
 ``` 
+## Adding the vampire character
+I had to add a new class called Vampire.cs and added this code for the constructor code and to declare some fields
+```
+ class Vampire
+    {
+        // declare fields to use in the class
+
+        public int x, y, width, height;//variables for the rectangle
+        public Image vampire;//variable for the planet's image
+
+        public Rectangle vampireRec;//variable for a rectangle to place our image in
+
+        //Create a constructor (initialises the values of the fields)
+        public Vampire()
+        {
+            x = 10;
+            y = 360;
+            width = 50;
+            height = 50;
+            vampire = Image.FromFile("vampire1.png");
+            vampireRec = new Rectangle(x, y, width, height);
+        }
+```
+After this i had to declare the new class as a field in the form so i added this code in the form
+``` 
