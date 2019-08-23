@@ -136,4 +136,14 @@ I had to add a new class called Vampire.cs and added this code for the construct
         }
 ```
 After this i had to declare the new class as a field in the form so i added this code in the form
+```
+       Vampire vampire = new Vampire(); 
 ``` 
+and i also had to some code after the constructor code to draw up the vampire
+```
+ public void drawVampire(Graphics g)
+        {
+
+            g.DrawImage(vampire, vampireRec);
+        }
+```
