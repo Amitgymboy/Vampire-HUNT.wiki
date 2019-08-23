@@ -1,23 +1,23 @@
 ## Pseudo-code
-Display the initial screen.
-Declare the variables to be used.
-Display instructions
-get a valid player name
-get a valid number of lives
-When the user clicks ‘Start’, enable timers to start the game.
-Repeat
-Move stakes and sword cross the screen.
-Move the player’s character left or right and up or down in response to the arrow keys.
-If a stake and swords reaches the left side of the screen then
-Place stake and sword at the right side of the screen
-	Increase score by 1.
-	Display the score.
+_Display the initial screen._
+_Declare the variables to be used._
+_Display instructions_
+_get a valid player name_
+_get a valid number of lives_
+_When the user clicks ‘Start’, enable timers to start the game._
+_Repeat_
+_Move stakes and sword cross the screen._
+_Move the player’s character left or right and up or down in response to the arrow keys._
+_If a stake and swords reaches the left side of the screen then_
+_Place stake and sword at the right side of the screen_
+	_Increase score by 1._
+	_Display the score._
 
-If a sword or stake hits the player’s character then
-	Decrease lives by 1
-	Display the score.
+_If a sword or stake hits the player’s character then_
+	_Decrease lives by 1_
+	_Display the score._
 
-Until user clicks the ‘Quit’ button or game is over.
+_Until user clicks the ‘Quit’ button or game is over._
 
 
 ## Wire-frame
