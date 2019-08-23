@@ -28,24 +28,25 @@ It also has where the basic layout of the design is going to be as well
 ## Declaring fields
 After creating the class for the object i added the code to declare fields that were going to be use in the class in the code
 ```
+       
         // declare fields to use in the class
         public int x, y, width, height;//variables for the rectangle
-        public Image planetImage;//variable for the planet's image
-        public Rectangle planetRec;//variable for a rectangle to place our image in
+        public Image stakeImage;//variable for the stake's image
+        public Rectangle stakeRec;//variable for a rectangle to place our image in
         public int score;
 ``` 
 ## Creating objects
 After i created a class for my object on my form i added the constructor code so it would place the object on the far right side of the form and get the right image for the object to be. The constructor code also creates the size of the object like 20 by 20       
 
 ```
-public Planet(int spacing)
+ public Stake(int spacing)
         {
-            x = 450;
-            y = 20;
-            width = 20;
-            height = 20;
-            planetImage = Image.FromFile("planet1.png");
-            planetRec = new Rectangle(x, y, width, height);
+            x = 700;
+            y = spacing;
+            width = 44;
+            height = 15;
+            stakeImage = Image.FromFile("stake.png");
+            stakeRec = new Rectangle(x, y, width, height);
         }
 ```
 ## Drawing object on form
@@ -62,36 +63,37 @@ So i added this code in the form code
 ```
 And in the object class in put in
 ```
-        public void drawPlanet(Graphics g)
+       // Methods for the Planet class
+        public void drawStake(Graphics g)
         {
-            planetRec = new Rectangle(x, y, width, height);
-            g.DrawImage(planetImage, planetRec);
+            stakeRec = new Rectangle(x, y, width, height);
+            g.DrawImage(stakeImage, stakeRec);
         }
 ```
 ## Making the objects move
 To make the objects move and rest at the right side when reaching the right side fully
 ```
- private void tmrplanet_Tick(object sender, EventArgs e)
+ private void tmrStake_Tick(object sender, EventArgs e)
         {
             for (int i = 0; i < 7; i++)
             {
-                planet[i].movePlanet();
+                planet[i].moveStake();
             }
             panel1.Invalidate();//makes the paint event fire to redraw the panel
         }
 ```
 and this code
 ```
- public void movePlanet()
+ public void moveStake()
         {
             x -= 5;
 
-            planetRec.Location = new Point(x, y);
+            stakeRec.Location = new Point(x, y);
 
-            if (planetRec.Location.X < 30)
+            if (stakeRec.Location.X < 30)
             {
                 x = 550;
-                planetRec.Location = new Point(x, y);
+                stakeRec.Location = new Point(x, y);
             }
 
         }
@@ -147,3 +149,4 @@ and i also had to some code after the constructor code to draw up the vampire
             g.DrawImage(vampire, vampireRec);
         }
 ```
+
