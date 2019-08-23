@@ -23,7 +23,7 @@ _Until user clicks the ‘Quit’ button or game is over._
 ## Wire-frame
 I have made the wire frame for my game which has what it will have on my game and where the objects and where the player is.
 It also has where the basic layout of the design is going to be as well
-![](file:///C:/Users/amitkumar/Desktop/Capture.PNG)
+![](https://github.com/Amitgymboy/Vampire-HUNT/blob/master/GAme.png)
 
 ## Declaring fields
 After creating the class for the object i added the code to declare fields that were going to be use in the class in the code
